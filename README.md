@@ -4,11 +4,11 @@
 
 **[阅读主报告](reports/overlay-v1.md)**　·　**[查看子系统规格与验收](reports/requirements-v1.md)**　·　**[核查论文和专利](reports/sources-v1.md)**
 
-[![图 1 三维动画节选，点击打开完整视频](mechanics/preview.gif)](https://raw.githubusercontent.com/OpticsPan/Thermal2/main/mechanics/interfaces-v1.mp4)
+[![图 1 三维动画节选，点击打开完整视频](mechanics/preview.gif)](https://raw.githubusercontent.com/OpticsPan/Thermal2/main/mechanics/interfaces-v2.mp4)
 
-**[完整动画 · 02:01](https://raw.githubusercontent.com/OpticsPan/Thermal2/main/mechanics/interfaces-v1.mp4)**　·　[分镜、专利原图索引和尺寸说明](mechanics/README.md)　·　[FreeCAD 模型](https://raw.githubusercontent.com/OpticsPan/Thermal2/main/mechanics/Immersion_interfaces_v1.FCStd)
+**[完整动画 · 0.75× · 02:41](https://raw.githubusercontent.com/OpticsPan/Thermal2/main/mechanics/interfaces-v2.mp4)**　·　[31 页专利对照 PPT](https://raw.githubusercontent.com/OpticsPan/Thermal2/main/mechanics/patent-comparison-v2.pptx)　·　[分镜、专利原图索引和尺寸说明](mechanics/README.md)　·　[FreeCAD 模型](https://raw.githubusercontent.com/OpticsPan/Thermal2/main/mechanics/Immersion_interfaces_v2.FCStd)
 
-*图 1 导读。按多项 ASML 专利实施例重建，未公开尺寸为示意。00:05 从物面开始，00:46 转到像面，01:43 单独展示热控分区。*
+*图 1 导读。按多项 ASML 专利实施例重建，未公开尺寸为示意。00:53 看掩模上方气流，01:09 看镜下水流，01:29 看气刀，01:51 看台内射流，02:08 看两路抽排。*
 
 ## 从问题进入
 
