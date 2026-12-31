@@ -22,11 +22,11 @@
 
 ### 1.1　先区分两个受热表面
 
-先随动画从掩模走到硅片，再对照图 1 看热量从哪里进入、沿哪条路径离开。00:34 看掩模上方两道喷口，00:58 看浸没头底面，01:29 看晶圆边缘的两道缝。01:43 起为另一项热控分区方案。各段按公开实施例重建，未公开的结构尺寸按示意处理。
+先随动画从掩模走到硅片，再对照图 1 看热量从哪里进入、沿哪条路径离开。00:45 看掩模上方两道喷口，01:09 看镜下水路，01:29 看气刀和抽排，01:59 看晶圆边缘的两道缝。02:17 起为另一项热控分区方案。各段按公开实施例重建，未公开的结构尺寸按示意处理。
 
-[![图 1 三维动画节选，点击打开完整视频](../mechanics/preview.gif)](https://raw.githubusercontent.com/OpticsPan/Thermal2/main/mechanics/interfaces-v1.mp4)
+[![图 1 三维动画节选，点击打开完整视频](../mechanics/preview.gif)](https://raw.githubusercontent.com/OpticsPan/Thermal2/main/mechanics/interfaces-v2.mp4)
 
-**[完整动画 · 02:01](https://raw.githubusercontent.com/OpticsPan/Thermal2/main/mechanics/interfaces-v1.mp4)**　·　[分镜、专利原图索引和尺寸说明](../mechanics/README.md)　·　[FreeCAD 模型](https://raw.githubusercontent.com/OpticsPan/Thermal2/main/mechanics/Immersion_interfaces_v1.FCStd)
+**[完整动画 · 0.75× · 02:41](https://raw.githubusercontent.com/OpticsPan/Thermal2/main/mechanics/interfaces-v2.mp4)**　·　[31 页专利对照 PPT](https://raw.githubusercontent.com/OpticsPan/Thermal2/main/mechanics/patent-comparison-v2.pptx)　·　[分镜、专利原图索引和尺寸说明](../mechanics/README.md)　·　[FreeCAD 模型](https://raw.githubusercontent.com/OpticsPan/Thermal2/main/mechanics/Immersion_interfaces_v2.FCStd)
 
 ![物面上方送风、中间掩模与下方光路，以及像面末片、浸没头、硅片和台面支点剖面](../figures/interfaces.svg)
 

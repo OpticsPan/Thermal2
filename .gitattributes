@@ -5,5 +5,6 @@
 *.FCStd binary
 *.mp4 binary
 *.gif binary
+*.pptx binary
 .gitignore text eol=lf
 .gitattributes text eol=lf
