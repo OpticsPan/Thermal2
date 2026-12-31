@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 425" width="1200" height="425" font-family="Microsoft YaHei">
+<rect x="0" y="0" width="1200" height="425" fill="#FFFFFF" rx="0"/>
+<text x="26" y="44" font-size="27" font-weight="700" text-anchor="start" fill="#123047">掩模热效应分项的变化</text>
+<text x="26" y="82" font-size="19" font-weight="400" text-anchor="start" fill="#425E72">同一暗场掩模两层剂量 10 与 30 mJ/cm²，取饱和状态。各栏为 X 或 Y 方向，单位 nm。</text>
+<text x="228" y="129" font-size="20" font-weight="700" text-anchor="start" fill="#123047">X 方向</text>
+<text x="26" y="178" font-size="20" font-weight="400" text-anchor="start" fill="#123047">平均场残差</text>
+<rect x="228" y="152" width="229.2" height="16" fill="#425E72" rx="3"/>
+<text x="466.2" y="167" font-size="18" font-weight="700" text-anchor="start" fill="#425E72">1.2</text>
+<rect x="228" y="173" width="114.6" height="16" fill="#007D76" rx="3"/>
+<text x="351.6" y="188" font-size="18" font-weight="700" text-anchor="start" fill="#007D76">0.6</text>
+<text x="26" y="243" font-size="20" font-weight="400" text-anchor="start" fill="#123047">点间噪声</text>
+<rect x="228" y="217" width="210.10000000000002" height="16" fill="#425E72" rx="3"/>
+<text x="447.1" y="232" font-size="18" font-weight="700" text-anchor="start" fill="#425E72">1.1</text>
+<rect x="228" y="238" width="95.5" height="16" fill="#007D76" rx="3"/>
+<text x="332.5" y="253" font-size="18" font-weight="700" text-anchor="start" fill="#007D76">0.5</text>
+<text x="26" y="308" font-size="20" font-weight="400" text-anchor="start" fill="#123047">片内漂移</text>
+<rect x="228" y="282" width="95.5" height="16" fill="#425E72" rx="3"/>
+<text x="332.5" y="297" font-size="18" font-weight="700" text-anchor="start" fill="#425E72">0.5</text>
+<rect x="228" y="303" width="38.2" height="16" fill="#007D76" rx="3"/>
+<text x="275.2" y="318" font-size="18" font-weight="700" text-anchor="start" fill="#007D76">0.2</text>
+<path d="M228 338 L641 338" stroke="#D4E2EB" stroke-width="1" fill="none"/>
+<text x="26" y="373" font-size="20" font-weight="700" text-anchor="start" fill="#123047">论文报告的总贡献</text>
+<rect x="228" y="347" width="286.5" height="16" fill="#425E72" rx="3"/>
+<text x="523.5" y="362" font-size="18" font-weight="700" text-anchor="start" fill="#425E72">1.5</text>
+<rect x="228" y="368" width="152.8" height="16" fill="#007D76" rx="3"/>
+<text x="389.8" y="383" font-size="18" font-weight="700" text-anchor="start" fill="#007D76">0.8</text>
+<text x="717" y="129" font-size="20" font-weight="700" text-anchor="start" fill="#123047">Y 方向</text>
+<rect x="717" y="152" width="324.7" height="16" fill="#425E72" rx="3"/>
+<text x="1050.7" y="167" font-size="18" font-weight="700" text-anchor="start" fill="#425E72">1.7</text>
+<rect x="717" y="173" width="57.3" height="16" fill="#007D76" rx="3"/>
+<text x="783.3" y="188" font-size="18" font-weight="700" text-anchor="start" fill="#007D76">0.3</text>
+<rect x="717" y="217" width="133.7" height="16" fill="#425E72" rx="3"/>
+<text x="859.7" y="232" font-size="18" font-weight="700" text-anchor="start" fill="#425E72">0.7</text>
+<rect x="717" y="238" width="76.4" height="16" fill="#007D76" rx="3"/>
+<text x="802.4" y="253" font-size="18" font-weight="700" text-anchor="start" fill="#007D76">0.4</text>
+<rect x="717" y="282" width="76.4" height="16" fill="#425E72" rx="3"/>
+<text x="802.4" y="297" font-size="18" font-weight="700" text-anchor="start" fill="#425E72">0.4</text>
+<rect x="717" y="303" width="38.2" height="16" fill="#007D76" rx="3"/>
+<text x="764.2" y="318" font-size="18" font-weight="700" text-anchor="start" fill="#007D76">0.2</text>
+<path d="M717 338 L1130 338" stroke="#D4E2EB" stroke-width="1" fill="none"/>
+<rect x="717" y="347" width="362.9" height="16" fill="#425E72" rx="3"/>
+<text x="1088.9" y="362" font-size="18" font-weight="700" text-anchor="start" fill="#425E72">1.9</text>
+<rect x="717" y="368" width="95.5" height="16" fill="#007D76" rx="3"/>
+<text x="821.5" y="383" font-size="18" font-weight="700" text-anchor="start" fill="#007D76">0.5</text>
+<rect x="329" y="113" width="19" height="16" fill="#425E72" rx="2"/>
+<text x="357" y="128" font-size="18" font-weight="400" text-anchor="start" fill="#425E72">NXT:1970Ci  ·  250 片/时</text>
+<rect x="820" y="113" width="19" height="16" fill="#007D76" rx="2"/>
+<text x="848" y="128" font-size="18" font-weight="400" text-anchor="start" fill="#007D76">NXT:1980Di  ·  275 片/时</text>
+</svg>
