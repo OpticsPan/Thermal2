@@ -4,9 +4,11 @@
 
 **[阅读主报告](reports/overlay-v1.md)**　·　**[查看子系统规格与验收](reports/requirements-v1.md)**　·　**[核查论文和专利](reports/sources-v1.md)**
 
-![物面掩模冷却和像面浸没头、晶圆台热边界示意](figures/interfaces.svg)
+[![图 1 三维动画节选，点击打开完整视频](mechanics/preview.gif)](https://raw.githubusercontent.com/OpticsPan/Thermal2/main/mechanics/interfaces-v1.mp4)
 
-*按公开原理绘制的界面示意。资料出处和结构边界见[主报告图 1](reports/overlay-v1.md)。*
+**[完整动画 · 02:01](https://raw.githubusercontent.com/OpticsPan/Thermal2/main/mechanics/interfaces-v1.mp4)**　·　[分镜、专利原图索引和尺寸说明](mechanics/README.md)　·　[FreeCAD 模型](https://raw.githubusercontent.com/OpticsPan/Thermal2/main/mechanics/Immersion_interfaces_v1.FCStd)
+
+*图 1 导读。按多项 ASML 专利实施例重建，未公开尺寸为示意。00:05 从物面开始，00:46 转到像面，01:43 单独展示热控分区。*
 
 ## 从问题进入
 
@@ -33,4 +35,4 @@ python model/budget.py --total 0.60 --bulk-gain 0.10 --gap-mm 1.5 --span-mm 1
 
 ## 版本与维护
 
-当前版本为 [v1 变更记录](CHANGELOG.md)。主文、规格和证据表按同版维护。重要数值变更同步更新计算、图注与验证记录。引用文献保留公开入口和原图位置，仓库仅收录原创文字、重绘图和计算程序。
+[查看版本记录](CHANGELOG.md)。主文、规格和证据表按同版维护。重要数值变更同步更新计算、图注与验证记录。引用文献保留公开入口和原图位置，仓库收录原创文字、重绘图、计算程序、教学模型和动画。
