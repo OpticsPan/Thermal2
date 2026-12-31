@@ -5,3 +5,5 @@ __pycache__/
 *.log
 .DS_Store
 Thumbs.db
+*.FCStd[0-9]*
+*.FCBak

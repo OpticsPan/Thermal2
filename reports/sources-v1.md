@@ -60,7 +60,7 @@
 | [CN111913368A](https://patents.google.com/patent/CN111913368A/zh) | 图 2、3，第 74–79、100–103 段 | 伞形片落片顺序、外环限流、片边换热和典型支点几何 |
 | [US20090059199A1](https://patents.google.com/patent/US20090059199A1/en) | 第 46、51、58 段 | 片台初温失配与弛豫动作。温度稳定后仍需检验摩擦锁定 |
 | [WO2025051465A1](https://patents.google.com/patent/WO2025051465A1/en) | 检索 burl stiffness 和 backfill gas pressure | 定位修正模型的物理输入。可指导采集，未给出本机摩擦和刚度标定结果 |
-| [US9618858B2](https://patents.google.com/patent/US9618858B2/en) | 图 6，51–53、71–76、81–83、95 | 径向分体、热隔离、内部液体射流和回液。WT 冷却液不与 IH 液体混用 |
+| [US9618858B2](https://patents.google.com/patent/US9618858B2/en) | 图 6、8，第 96–105、115–118 段 | 径向分体、热隔离、内部射流。片边抽排液与台内回水可共用通道 62，也可分设 62、120。参见[结构动画 01:36](../mechanics/README.md) |
 | [US20170090304A1](https://patents.google.com/patent/US20170090304A1/en) | 图 9、10，第 89–90、170 段 | 离散连接桥、抽排体隔热、台体材料选项 |
 | [EP4111261A1](https://patents.google.com/patent/EP4111261A1/en) | 图 5、6，第 61–76 段 | 承片体、热调主体、下支撑和抽排体。第 72 段区分上侧 41 与下侧 91 |
 | [WO2022243005A1](https://patents.google.com/patent/WO2022243005A1/en) | 图 4，第 59–67 段 | 支点模块、主体、水路和背填气模块。制造接口独立于径向热隔离 |

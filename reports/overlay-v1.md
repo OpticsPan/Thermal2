@@ -22,6 +22,12 @@
 
 ### 1.1　先区分两个受热表面
 
+先随动画从掩模走到硅片，再对照图 1 看热量从哪里进入、沿哪条路径离开。00:34 看掩模上方两道喷口，00:58 看浸没头底面，01:29 看晶圆边缘的两道缝。01:43 起为另一项热控分区方案。各段按公开实施例重建，未公开的结构尺寸按示意处理。
+
+[![图 1 三维动画节选，点击打开完整视频](../mechanics/preview.gif)](https://raw.githubusercontent.com/OpticsPan/Thermal2/main/mechanics/interfaces-v1.mp4)
+
+**[完整动画 · 02:01](https://raw.githubusercontent.com/OpticsPan/Thermal2/main/mechanics/interfaces-v1.mp4)**　·　[分镜、专利原图索引和尺寸说明](../mechanics/README.md)　·　[FreeCAD 模型](https://raw.githubusercontent.com/OpticsPan/Thermal2/main/mechanics/Immersion_interfaces_v1.FCStd)
+
 ![物面上方送风、中间掩模与下方光路，以及像面末片、浸没头、硅片和台面支点剖面](../figures/interfaces.svg)
 
 *图 1　热量和力作用在哪一层。左图据 [Kim 等图 1](https://doi.org/10.1117/12.2259792) 与 [ASML 夹持专利图 5](https://patents.google.com/patent/US20190391501A1/en)，右图据 [Mulkens 等图 1](https://doi.org/10.1117/12.774958) 和 [ASML 热控专利图 9–12](https://patents.google.com/patent/US20220206400A1/en) 绘制。图示合并了多种公开原理，省略对称结构，尺寸和端口数无比例含义。*
@@ -229,6 +235,8 @@ T 是层间有符号温差，u 是材料的径向位移。纯均温时还原为 
 [US8848164B2 图 6](https://patents.google.com/patent/US8848164B2/en)提出近恒定超纯水源、旁路分流和主路反馈。单开口举例 0.25–2.5 L/min，变化率约 1 (L/min)/s，变流时保持出口 mK 级稳定。文中另举温度准确度优于 50 mK。单口、总流量、温度准确度和短时稳定性是四个不同指标。没有有效出流面积和流量分配，不能从 L/min 推断水层速度。
 
 [US9213246B2 图 6](https://patents.google.com/patent/US9213246B2/en)将抽排两相流脉动分成经气液直接作用于 WT、先激励 IH 再传台两条路径。[EP1843206B1 图 6](https://patents.google.com/patent/EP1843206B1/en)讨论 WT 内水路自身的压力波动。三种扰动需要独立的压力与相对运动测量。若温度稳定而跟踪误差随阀门切换同步跳变，应优先排查压力传递。
+
+片面浸没水与台内冷却水的作用位置不同，还要查两者的回路是否在下游连通。[US9618858B2 图 6、第 101–103 段](https://patents.google.com/patent/US9618858B2/en)允许片边抽排与台内回水经开口 61、91 汇入同一通道 62，图 8、第 115–118 段另给出分流方案。共用通道时可同步测抽排压力、射流腔压力和台体位移，检验片边过水时的压力扰动是否传入冷却腔。
 
 ### 6.3　残滴蒸发不只发生在晶圆上
 
